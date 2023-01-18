@@ -3,13 +3,13 @@
 This is the place to get started!
 
 List of block classes added by A Culinary Artillery:
--BlockMeatHooks
--BlockBottleRack
--BlockMixingBowl
--BlockBottle
--BlockSpile
--BlockSaucepan
--BlockExpandedClayOven
+- BlockMeatHooks
+- BlockBottleRack
+- BlockMixingBowl
+- BlockBottle
+- BlockSpile
+- BlockSaucepan
+- BlockExpandedClayOven
 
 List of block entity classes added:
 - MeatHooks
