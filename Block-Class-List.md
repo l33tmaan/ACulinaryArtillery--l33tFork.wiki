@@ -12,11 +12,11 @@ aculinaryartillery:shapes/block/bottle/glassbottleempty.json
 ``` 
 This is one of the bottle's limitations for now.
 
-- BlockBottleRack
+- ### BlockBottleRack
  
 
-- BlockExpandedClayOven
-- BlockMeatHooks
-- BlockMixingBowl
-- BlockSaucepan
-- BlockSpile
+- ### BlockExpandedClayOven
+- ### BlockMeatHooks
+- ### BlockMixingBowl
+- ### BlockSaucepan
+- ### BlockSpile
