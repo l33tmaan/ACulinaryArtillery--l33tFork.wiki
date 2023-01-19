@@ -56,3 +56,17 @@ capacityLitres: 20                                (how many litres of liquid thi
 ```
 
 - ### BlockSpile
+This class allows the block to generate liquids in the block directly beneath it. The liquid that is generated can be defined in any block's attributes but the spile is intended for use with logs. 
+The spile can only be placed on a block without another spile on it or else it will pop off. A bucket, saucepan, or cauldron must be placed directly beneath it in order to collect liquids. It has a chance to drip a certain amount of sap every interval within its harvest season(month). 
+
+Adds the `sapProperties` attribute for use in a block's JSON (NOTE: this goes in the block that the spile is placed on, not the spile's JSON!).
+```
+sapProperties: { 
+	sap: "expandedfoods:birchsapportion",              (what liquid is output by the spile)
+	dripCount: 1,                                      (how much liquid is output)
+	dripChance: 1.0,                                   (how likely is the spile to generate an output)
+	dripTime: 12,                                      (how often is the dripChance check made)
+	seasons: [6, 5],                                   (what months will the dripChance check be made in)
+},
+```
+A block with this class should probably use the `HorizontalAttachable` behavior.
