@@ -22,5 +22,12 @@ This class is a copy of the BlockClayOven class from the vanilla game, but is ca
 This class can hold up to 4 items with the `meathookable: true` attribute in their JSON. A block with this class can add the `cureRate` and `dryRate` attributes to affect how quickly this block accelerates the 'transitionableProps' property with types of `Cure` or `Dry`. Other types are unaffected.
 
 - ### BlockMixingBowl
+This class adds a new interface to the block, where you can place 6 items in the upper slots and right-click the block in order to generate an output in the lower-right slot. This output is determined by Kneading recipes. Kneading recipes do not require precise numbers in order to generate an output - the system will take the appropriate amount from the 6 upper slots if possible.
+A cooking pot can be placed in the lower-left slot in order to access Mixing recipes. These work similarly to vanilla meals, and DO require precise proportions. 
+The `capacityLitres` attribute can be added to the block's JSON to determine how many liters of liquid can fit into each of the 6 upper slots. 
+This block can be fed items from a hopper, but it will only target the upper-leftmost slot. You can lock this block to make it so only specific items can be placed into it via the hopper.
+You can power this block from below with mechanical power and it will output items and meals as if it were a quern.
+IMPORTANT: This block is the ONLY ONE capable of creating items with extra nutrients. This means everything from the Item Class List except the EggCrack class.
+
 - ### BlockSaucepan
 - ### BlockSpile
