@@ -44,15 +44,15 @@ This block checks for Simmer recipes in order to output items.
 You can CTRL+right click this block to seal it with a lid, boosting the perish timer of the liquid inside similarly to a bottle.
 Adds the following attributes to the block's JSON for use (feel free to change the values):
 ```
-lidSound: "game:sounds/block/planks",             _(what sound is played when placing a lid)_
-canSeal: true,                                    _(allows you to place a lid with CTRL+ right click)_
-lidPerishRate: 0.9,                               _(applies this rate multiplier to the liquid inside this block but ONLY when it is sealed with a lid)_
-maxTemperature: 900,                              _(how hot can the block get during cooking)_
-maxFillLevel: 8,                                  _(related to liquid visual display)_ 
-maxContainerSlotStackSize: 20,                    _(how many items can fit in 1 slot)_
-cookingSlotCapacityLitres: 20,                    _(how many liters of liquid can fit in 1 slot)_
-liquidcontainer: true,                            _(allows this item to hold liquids like a bucket)_
-capacityLitres: 20                                _(how many litres of liquid this block can store like a bucket)_
+lidSound: "game:sounds/block/planks",             (what sound is played when placing a lid)
+canSeal: true,                                    (allows you to place a lid with CTRL+ right click)
+lidPerishRate: 0.9,                               (applies this rate multiplier to the liquid inside this block but ONLY when it is sealed with a lid)
+maxTemperature: 900,                              (how hot can the block get during cooking)
+maxFillLevel: 8,                                  (related to liquid visual display)
+maxContainerSlotStackSize: 20,                    (how many items can fit in 1 slot)
+cookingSlotCapacityLitres: 20,                    (how many liters of liquid can fit in 1 slot)
+liquidcontainer: true,                            (allows this item to hold liquids like a bucket)
+capacityLitres: 20                                (how many litres of liquid this block can store like a bucket)
 ```
 
 - ### BlockSpile
