@@ -13,10 +13,14 @@ aculinaryartillery:shapes/block/bottle/glassbottleempty.json
 This is one of the bottle's limitations for now.
 
 - ### BlockBottleRack
- 
+This class makes the block capable of holding 16 instances of the BlockBottle class, in a 4x4 grid slot system. Grid orientation changes for `bottlerackcorner` block.
 
 - ### BlockExpandedClayOven
+This class is a copy of the BlockClayOven class from the vanilla game, but is capable of processing extra nutrition.
+
 - ### BlockMeatHooks
+
+
 - ### BlockMixingBowl
 - ### BlockSaucepan
 - ### BlockSpile
