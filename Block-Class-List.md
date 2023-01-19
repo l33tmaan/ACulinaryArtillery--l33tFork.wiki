@@ -19,7 +19,7 @@ This class makes the block capable of holding 16 instances of the BlockBottle cl
 This class is a copy of the BlockClayOven class from the vanilla game, but is capable of processing extra nutrition.
 
 - ### BlockMeatHooks
-
+This class can hold up to 4 items with the `meathookable: true` attribute in their JSON. A block with this class can add the `cureRate` and `dryRate` attributes to affect how quickly this block accelerates the 'transitionableProps' property with types of `Cure` or `Dry`. Other types are unaffected.
 
 - ### BlockMixingBowl
 - ### BlockSaucepan
