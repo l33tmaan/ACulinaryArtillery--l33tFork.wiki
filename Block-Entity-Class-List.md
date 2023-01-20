@@ -1,7 +1,9 @@
-- MeatHooks
-- BottleRack
-- MixingBowl
-- Bottle
-- Spile
-- Saucepan
-- ExpandedOven
+- BEBottle
+- BEMixingBowl
+- BlockEntityBottleRack
+- BlockEntityExpandedOven
+- BlockEntityMeatHooks
+- BlockEntitySaucepan
+- BlockEntitySpile
+
+I'm not sure how necessary this page is. :thinking: 
